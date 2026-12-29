@@ -1,12 +1,50 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "notices": [
     {
+      "id": "sample-topic-mark-20261229",
+      "category": "update",
+      "pinned": true,
+      "publishedAt": "2026-12-29T14:17:00+09:00",
+      "expiresAt": "2027-01-05T14:17:00+09:00",
+      "title": "[샘플] 새 사진이 들어온 주제를 한눈에",
+      "body": "주제 폴더 옆에 작은 빗금 세 개가 보이시나요?\n\n사진 분석이 끝나면 새 사진이 들어온 주제 폴더의 오른쪽 위에 표시가 생겨요. 목록을 열고 표시가 있는 폴더를 눌러 보세요.\n\n열어 본 폴더의 표시만 사라져요. 아직 확인하지 않은 주제는 다음에 목록을 열어도 쉽게 찾을 수 있어요.",
+      "translations": {
+        "en": {
+          "title": "[Sample] Spot new photos in your topics",
+          "body": "Look for three little strokes above a topic folder.\n\nAfter analysis, folders with newly sorted photos get a mark in the upper-right corner. Open the menu and tap a marked folder to see the photos.\n\nOnly the folder you open loses its mark. The others stay marked until you check them."
+        }
+      }
+    },
+    {
+      "id": "sample-maintenance-20261229",
+      "category": "maintenance",
+      "pinned": false,
+      "publishedAt": "2026-12-29T14:17:00+09:00",
+      "expiresAt": "2027-01-05T14:17:00+09:00",
+      "title": "[샘플] 점검 안내는 이렇게 보여요",
+      "body": "화면 확인용 공지입니다. 실제 점검은 진행되지 않아요.\n\n점검이 예정되면 이곳에 시작 시각과 예상 종료 시각, 잠시 이용하기 어려운 기능을 안내해 드릴게요.\n\n이 안내를 위해 앱을 종료하거나 설정을 바꾸실 필요는 없어요.",
+      "translations": {
+        "en": {
+          "title": "[Sample] How maintenance notices look",
+          "body": "This is a preview. No maintenance is taking place for this notice.\n\nA maintenance notice will list the start time, expected end time and any features that may be temporarily unavailable.\n\nYou can keep using the app without changing your settings."
+        }
+      }
+    },
+    {
       "id": "notice-20261229-001",
+      "category": "general",
+      "pinned": false,
       "title": "[테스트] PIC'SORT 공지사항 안내",
-      "content": "안녕하세요, PIC'SORT입니다.\n\n이 공지는 공지사항 기능의 정상 작동 여부를 확인하기 위해 등록한 초기 테스트용 공지입니다.\n\n공지 목록과 상세 내용이 정상적으로 표시되는지 확인하기 위한 것으로, 실제 서비스 변경이나 별도로 진행하실 작업은 없습니다.\n\n테스트가 완료되면 이 공지는 수정되거나 삭제될 수 있습니다.\n\n앞으로 이곳을 통해 업데이트 소식과 주요 안내 사항을 전해드리겠습니다.\n\n감사합니다.",
-      "publishedAt": "2026-12-29T00:00:00+09:00"
+      "body": "안녕하세요, PIC'SORT입니다.\n\n이 공지는 공지사항 기능의 정상 작동 여부를 확인하기 위해 등록한 초기 테스트용 공지입니다.\n\n공지 목록과 상세 내용이 정상적으로 표시되는지 확인하기 위한 것으로, 실제 서비스 변경이나 별도로 진행하실 작업은 없습니다.\n\n테스트가 완료되면 이 공지는 수정되거나 삭제될 수 있습니다.\n\n앞으로 이곳을 통해 업데이트 소식과 주요 안내 사항을 전해드리겠습니다.\n\n감사합니다.",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "translations": {
+        "en": {
+          "title": "[Test] Welcome to PIC'SORT notices",
+          "body": "Welcome to PIC'SORT!\n\nThis test post checks how notices appear in the list and when you open them. No action is needed.\n\nWe may edit or remove this post after testing. You’ll find updates and important announcements here.\n\nThank you!"
+        }
+      }
     }
   ]
 }
